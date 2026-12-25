@@ -24,7 +24,7 @@ _注：静态闭包是保守上界，可能包含仅在 DWG/桌面 CAD 分支触
 
 | 类别 | Python 模块数 | 文档/资源条目数 |
 | --- | ---: | ---: |
-| 保留 KEEP | 30 | 15 |
+| 保留 KEEP | 30 | 19 |
 | 待定 PENDING | 7 | 9 |
 | 可移除 REMOVABLE | 214 | 52 |
 | **合计** | **251** | — |
@@ -68,6 +68,7 @@ _注：静态闭包是保守上界，可能包含仅在 DWG/桌面 CAD 分支触
 
 - `.gitattributes`
 - `.gitignore`
+- `BASELINE.md`
 - `KEEP.md`
 - `LICENSE`
 - `MANIFEST.in`
@@ -76,7 +77,10 @@ _注：静态闭包是保守上界，可能包含仅在 DWG/桌面 CAD 分支触
 - `SCOPE.md`
 - `SKILL.md`
 - `THIRD_PARTY_NOTICES.md`
+- `UPSTREAM_README.md`
+- `UPSTREAM_README_ZH.md`
 - `agents/openai.yaml`
+- `examples/demo-delivery/`
 - `pyproject.toml`
 - `requirements.txt`
 - `setup.py`

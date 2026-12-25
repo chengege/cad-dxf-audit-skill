@@ -138,7 +138,9 @@ def classify(modules: dict[str, Path], deps: dict[str, set[str]], dynamic: dict[
 def artifact_buckets() -> tuple[list[str], list[str], list[str]]:
     keep_art = [
         "LICENSE", "THIRD_PARTY_NOTICES.md", "README.md", "README_ZH.md",
+        "UPSTREAM_README.md", "UPSTREAM_README_ZH.md", "BASELINE.md",
         "SKILL.md", "SCOPE.md", "KEEP.md", "pyproject.toml", "setup.py",
+        "examples/demo-delivery/",
         "requirements.txt", "MANIFEST.in", ".gitattributes", ".gitignore",
         "agents/openai.yaml", "tests/smoke_test.py",
     ]
