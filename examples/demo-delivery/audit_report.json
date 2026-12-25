@@ -1,0 +1,62 @@
+{
+  "dxf_path": "H:\\cad作图\\cad-dxf-audit-skill\\examples\\demo-delivery\\revised_plate.dxf",
+  "sha256": "9df00c650aae51be6c5ee0b5c5d6f4089b38805b8503dba7f0dadebb9769d6ad",
+  "insunits": 4,
+  "entity_count": 6,
+  "health_score": 100.0,
+  "grade": "S",
+  "status": "healthy",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "total_issues": 0,
+    "tampering_count": 0,
+    "topology_gap_count": 0,
+    "degenerate_count": 0,
+    "duplicate_count": 0,
+    "collision_count": 0
+  },
+  "issues": [],
+  "drawing_structure": {
+    "blocks": [
+      {
+        "name": "_ARCHTICK",
+        "block_record_handle": "74",
+        "base_point": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "references": []
+      },
+      {
+        "name": "_CLOSEDFILLED",
+        "block_record_handle": "78",
+        "base_point": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "references": []
+      },
+      {
+        "name": "_CLOSEDBLANK",
+        "block_record_handle": "84",
+        "base_point": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "references": []
+      }
+    ],
+    "unresolved_inserts": [],
+    "paper_layouts": [
+      {
+        "name": "Layout1",
+        "viewports": []
+      }
+    ]
+  }
+}

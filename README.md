@@ -8,6 +8,24 @@ CAD DXF 审计与局部修订 Skill——改对一处，确认其余特征零改
 > Original copyright: Copyright (c) 2026 Rick.
 > See THIRD_PARTY_NOTICES.md.
 
+**交付包能力清单（仅 3 项）**
+
+1. `audit_legacy_dxf` — 外发前旧版 DXF 审计：重复线、CAM 微间隙、篡改尺寸标注、炸开假尺寸、文字与线条碰撞
+2. `compare_untouched` — 局部修订后确认范围外特征零改动，输出差异报告
+3. `.cad-checkpoints` — 修订前不可变快照与原子回滚
+
+完整支持/不支持边界见 [SCOPE.md](SCOPE.md)；依赖归类见 [KEEP.md](KEEP.md)；基线测试见 [BASELINE.md](BASELINE.md)。
+
+## Example delivery
+
+合成安装板 DXF（四孔 + 居中开窗）：横向孔距 120 → 130，仅移动右列两个孔。
+
+- `audit_legacy_dxf`：`healthy` / `S` / 100 分，重复线 0、微间隙 0、篡改尺寸 0、碰撞 0
+- `compare_untouched`：除目标 2 个孔位外，其余 4 个特征零改动（`unexpected_changes: []`）
+- `.cad-checkpoints`：回滚后 SHA-256 与输入文件完全一致
+
+输入、输出、审计报告与帖子草稿见 [examples/demo-delivery](examples/demo-delivery/README.md)。
+
 <div align="center">
 
 <picture>
