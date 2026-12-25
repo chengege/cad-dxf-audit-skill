@@ -1,12 +1,22 @@
+# cad-dxf-audit-skill｜CAD DXF 审计与局部修订 Skill
+
+CAD DXF 审计与局部修订 Skill——改对一处，确认其余特征零改动。
+
+图核 / DraftGuard ｜ 改一处，核全图。基于 XiaoGuai23/cad-operations-skill（MIT License，Copyright (c) 2026 Rick）修改。当前仅支持 DXF，不处理 DWG/STEP。
+
+> Based on XiaoGuai23/cad-operations-skill (MIT License).
+> Original copyright: Copyright (c) 2026 Rick.
+> See THIRD_PARTY_NOTICES.md.
+
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="CAD Operations Skill" src="assets/hero-light.svg" width="100%">
+  <img alt="图核 / DraftGuard — CAD DXF 审计与局部修订 Skill" src="assets/hero-light.svg" width="100%">
 </picture>
 
-<h3>面向 AI 智能体的零幻觉二维/三维 CAD 自动出图、土木桥梁全套毕设/施工图与矢量精改平台</h3>
+<h3>图核 / DraftGuard — CAD DXF 审计与局部修订 Skill · 改一处，核全图</h3>
 
 <!-- 语言切换胶囊 -->
 <p>

@@ -1,12 +1,22 @@
+# cad-dxf-audit-skill｜CAD DXF 审计与局部修订 Skill
+
+CAD DXF 审计与局部修订 Skill——改对一处，确认其余特征零改动。
+
+图核 / DraftGuard ｜ 改一处，核全图。基于 XiaoGuai23/cad-operations-skill（MIT License，Copyright (c) 2026 Rick）修改。当前仅支持 DXF，不处理 DWG/STEP。
+
+> Based on XiaoGuai23/cad-operations-skill (MIT License).
+> Original copyright: Copyright (c) 2026 Rick.
+> See THIRD_PARTY_NOTICES.md.
+
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="CAD Operations Skill" src="assets/hero-light.svg" width="100%">
+  <img alt="DraftGuard / 图核 — CAD DXF Audit &amp; Surgical Revision Skill" src="assets/hero-light.svg" width="100%">
 </picture>
 
-<h3>Effortless, Zero-Hallucination 2D/3D CAD, Civil Bridge Suites &amp; Surgical Vector Revision for AI Agents</h3>
+<h3>DraftGuard / 图核 — CAD DXF Audit &amp; Surgical Local Revision Skill · 改一处，核全图</h3>
 
 <!-- Language Switcher Pills -->
 <p>
@@ -47,7 +57,7 @@
 
 ---
 
-**CAD Operations Skill** is an industrial-grade **2D &amp; 3D CAD drafting, civil &amp; highway bridge suite, surgical vector revision, and legacy drawing audit platform** built for AI coding agents (**Claude Code, Cursor, Codex, Antigravity**) and automated engineering pipelines.
+**图核 / DraftGuard (`cad-dxf-audit-skill`)** is a focused **CAD DXF legacy audit &amp; surgical local revision skill** for AI coding agents. 改一处，核全图：fix one feature, verify every other feature is untouched.
 
 Compile `.doc` / `.docx` / `.pdf` / `.md` specifications (including OMML math & embedded schematics) into collision-free **GB/T &amp; ISO blueprints**, deliver complete **22-sheet A3 highway bridge construction drawing albums + Word graduation theses**, reconstruct **Tianzheng (`T20`/`TArch` `PROXYGRAPHICS=0`) architectural base maps &amp; draft `GB/T 50114` HVAC heating sets**, generate parametric **WWTP hydraulic &amp; substation SLD sheets**, build watertight **3D STEP/GLB solids**, audit **P&amp;ID process pipe netlists (`cad_get_drawing_process(verify_pid_netlist=true)`, marking zero-pipe drawings `unverified`)** &amp; wild legacy DXFs for **tampered dimensions &amp; micro-gaps**, and revise exact entities through **point-click / marquee Red-Green Vector Diff**—all protected by SHA-256 hash locks, `.cad-checkpoints` rollback, and `compare_untouched` out-of-scope guardrails.
 
@@ -130,9 +140,9 @@ Compile `.doc` / `.docx` / `.pdf` / `.md` specifications (including OMML math & 
 ### 1. One-line install, zero-clone Studio launch &amp; full bridge suite:
 
 ```bash
-# Install router + 9 companion skills into Claude Code / Cursor / Codex / Antigravity, or launch Studio via uvx
-npx skills add XiaoGuai23/cad-operations-skill
-uvx --from git+https://github.com/XiaoGuai23/cad-operations-skill cad-skill mcp-http --port 8765
+# Install the CAD DXF audit & surgical revision skill into Claude Code / Cursor / Codex / Antigravity
+npx skills add chengege/cad-dxf-audit-skill
+uvx --from git+https://github.com/chengege/cad-dxf-audit-skill cad-skill mcp-http --port 8765
 
 # Generate 22-sheet 4×25m bridge album + Word thesis, or standalone 3×30m 3-column bridge suite
 cad-skill bridge-suite --out output/wenchang_22_suite --with-thesis --json
