@@ -24,6 +24,9 @@ output/
 *.pdf
 *.svg
 *.png
+# Week-1 public delivery demo ships its synthetic DXF and comparison image.
+!examples/demo-delivery/*.dxf
+!examples/demo-delivery/*.png
 *.step
 *.stp
 *.stl
