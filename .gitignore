@@ -66,3 +66,5 @@ cases/**/reconstructed_previews/
 
 # DXF used by the Studio flange redline walkthrough
 !runtime/cad-2d-skill/src/cad_skill_core/web_assets/assets/flange-redline/flange.dxf
+
+*.miora
